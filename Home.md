@@ -1,5 +1,7 @@
 # Welcome to the Cheatnut Framework wiki!
 
+I build this framework for my PHP practice.
+
 ## Install
 
 Install with composer
