@@ -1,10 +1,6 @@
-### Welcome to the Cheatnut Framework wiki!
+# Welcome to the Cheatnut Framework wiki!
 
 ## Install
-
-
-***
-
 
 Install with composer
 
